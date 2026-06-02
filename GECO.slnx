@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GECO.Application/GECO.Application.csproj" />
+    <Project Path="src/GECO.Domain/GECO.Domain.csproj" />
+    <Project Path="src/GECO.Infrastructure/GECO.Infrastructure.csproj" />
+    <Project Path="src/GECO.Web/GECO.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GECO.Tests/GECO.Tests.csproj" />
+  </Folder>
+</Solution>

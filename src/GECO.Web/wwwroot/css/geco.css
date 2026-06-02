@@ -1,0 +1,36 @@
+﻿:root {
+    --geco-color-principal: #2563eb;
+    --geco-color-secundario: #0f172a;
+    --geco-color-fondo: #f8fafc;
+    --geco-color-borde: #e5e7eb;
+}
+
+body {
+    background-color: var(--geco-color-fondo);
+}
+
+.geco-page-title {
+    font-weight: 700;
+    color: var(--geco-color-secundario);
+}
+
+.geco-card-metrica {
+    border: 1px solid var(--geco-color-borde);
+    border-radius: 14px;
+}
+
+.geco-estado-borrador {
+    background-color: #e5e7eb;
+}
+
+.geco-estado-enviada {
+    background-color: #dbeafe;
+}
+
+.geco-estado-aceptada {
+    background-color: #dcfce7;
+}
+
+.geco-estado-rechazada {
+    background-color: #fee2e2;
+}
